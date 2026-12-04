@@ -1,0 +1,5 @@
+CS100, Introduction to Computer Science
+CS200, Programming Fundamentals,CS100
+CS300,Data Structures,CS200
+MAT100,College Mathematics
+CS400,Advanced Algorithms,CS300,MAT100
