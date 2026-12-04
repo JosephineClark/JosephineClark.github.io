@@ -24,7 +24,17 @@ This enhancement demonstrates my ability to improve an existing mobile applicati
 
 Algorithms and Data Structures
 
-This section will demonstrate algorithm design, data structure selection, and evaluation of efficiency and design trade-offs.
+This enhancement demonstrates my ability to apply algorithmic principles and appropriate data structures to improve an existing C++ Course Planner application. The enhanced application incorporates directed graphs, Kahn's topological sorting algorithm, priority queues, circular dependency detection, missing prerequisite validation, and improved memory managment.
+
+- [Original Course Planner Application](algorithms-data-structures/CS%20300_project%20two.txt)
+- [Enhanced Course Planner Application](algorithms-data-structures/CoursePlanner_Enhanced.cpp)
+- [Algorithms and Data Structures Enhancement Narrative](algorithms-data-structures/narrative.md)
+
+## Testing Files
+
+- [Valid Course Prerequisites](algorithms-data-structures/test_courses.csv)
+- [Circular Dependency Test](algorithms-data-structures/test_cycle.csv)
+- [Missing Prerequisite Test](algorithms-data-strucutures/test_missing.csv)
 
 
 Databases
